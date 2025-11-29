@@ -172,7 +172,6 @@ export const SelectStyled = styled("div")<{ absolute?: boolean }>(
     flexDirection: "column",
     gap: "0.5rem",
     alignItems: "flex-start",
-    width: "200px",
     margin: "0.5rem 0",
 
     // Apply absolute positioning only when "absolute" prop is true
@@ -198,7 +197,6 @@ export const SelectStyled = styled("div")<{ absolute?: boolean }>(
       cursor: "pointer",
       outline: "none",
       transition: "border-color 150ms ease, box-shadow 150ms ease",
-      boxSizing: "border-box",
 
       "@media (min-width: 600px)": {},
     },
@@ -213,8 +211,7 @@ export const SelectStyled = styled("div")<{ absolute?: boolean }>(
     },
 
     "@media (max-width: 600px)": {
-      maxWidth: "100%",
-      width: "100%",
+      width: "fit-content",
     },
   })
 );
